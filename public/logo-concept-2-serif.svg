@@ -1,0 +1,47 @@
+<svg width="200" height="80" viewBox="0 0 200 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="navy2" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#001a3d;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#002855;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+
+  <!-- O with serif style -->
+  <g transform="translate(10, 25)">
+    <circle cx="15" cy="15" r="13" fill="none" stroke="url(#navy2)" stroke-width="4.5"/>
+    <circle cx="15" cy="15" r="8" fill="none" stroke="#D4AF37" stroke-width="1.5"/>
+    <!-- Serif accents -->
+    <rect x="13" y="-1" width="4" height="3" fill="#D4AF37"/>
+    <rect x="13" y="29" width="4" height="3" fill="#D4AF37"/>
+  </g>
+
+  <!-- L with serif details -->
+  <g transform="translate(45, 25)">
+    <path d="M 5 0 L 5 28 L 25 28" stroke="url(#navy2)" stroke-width="4.5" stroke-linecap="square"/>
+    <rect x="3" y="-2" width="4" height="4" fill="#D4AF37"/>
+    <rect x="3" y="27" width="4" height="3" fill="#D4AF37"/>
+    <rect x="23" y="27" width="4" height="3" fill="#D4AF37"/>
+  </g>
+
+  <!-- A with serif styling -->
+  <g transform="translate(80, 25)">
+    <path d="M 5 30 L 15 0 L 25 30" stroke="url(#navy2)" stroke-width="4.5" stroke-linecap="square" stroke-linejoin="miter"/>
+    <path d="M 9 18 L 21 18" stroke="#D4AF37" stroke-width="3" stroke-linecap="round"/>
+    <!-- Top serif -->
+    <circle cx="15" cy="0" r="3" fill="#D4AF37"/>
+    <!-- Base serifs -->
+    <rect x="3" y="29" width="4" height="3" fill="#D4AF37"/>
+    <rect x="23" y="29" width="4" height="3" fill="#D4AF37"/>
+  </g>
+
+  <!-- Vertical divider -->
+  <line x1="115" y1="20" x2="115" y2="60" stroke="#D4AF37" stroke-width="1.5"/>
+
+  <!-- Professional text block -->
+  <g transform="translate(125, 25)">
+    <text x="0" y="12" font-family="Georgia, serif" font-size="14" font-weight="700" fill="#001a3d" letter-spacing="2">OLA</text>
+    <text x="0" y="26" font-family="Georgia, serif" font-size="8" fill="#003875" letter-spacing="1.5">LAW FIRM</text>
+    <line x1="0" y1="29" x2="65" y2="29" stroke="#D4AF37" stroke-width="0.5"/>
+    <text x="0" y="38" font-family="Georgia, serif" font-size="6" fill="#003875">Advocates &amp; Legal Consultants</text>
+  </g>
+</svg>

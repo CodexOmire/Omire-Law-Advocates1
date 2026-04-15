@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://omirelawadvocates.co.ke/sitemap.xml
